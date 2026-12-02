@@ -1,4 +1,18 @@
-## Hi there 👋
+# Hey, I'm Arav! 👋
+
+I'm a Computer Science and Engineering student at Manipal Institute of Technology, Bengaluru.
+
+I enjoy building things, solving problems, and understanding how technology works.
+
+### 🚀 Currently
+
+- Learning full-stack web development through [The Odin Project](https://www.theodinproject.com/).
+- Strengthening my data structures and algorithms skills.
+- Applying what I learn through hands-on projects.
+
+### 🛠️ Technologies & Tools
+
+[![Technologies and Tools](https://skillicons.dev/icons?i=html,css,js,git,github,vscode)](https://skillicons.dev)
 
 <!--
 **Unstoppable-AJ-LimitsNotFound/Unstoppable-AJ-LimitsNotFound** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
