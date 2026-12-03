@@ -12,7 +12,7 @@ I enjoy building things, solving problems, and understanding how technology work
 
 ### 🛠️ Technologies & Tools
 
-[![Technologies and Tools](https://skillicons.dev/icons?i=html,css,js,git,github,vscode)](https://skillicons.dev)
+[![Technologies and Tools](https://skillicons.dev/icons?i=c,cpp,java,py,html,css,js,git,github,vscode)](https://skillicons.dev)
 
 <!--
 **Unstoppable-AJ-LimitsNotFound/Unstoppable-AJ-LimitsNotFound** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
